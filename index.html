@@ -55,8 +55,9 @@
   }],
   "makesOffer": [
     {"@type": "Offer", "name": "Binicilik dersi (tek ders)", "price": "2800", "priceCurrency": "TRY"},
-    {"@type": "Offer", "name": "At pansiyonu 2027, boş standart box: seyis hizmeti, bakım, ot, yem, talaş ve box temizliği dahil değildir (aylık)", "price": "30000", "priceCurrency": "TRY"},
-    {"@type": "Offer", "name": "At pansiyonu, tam bakım 2027: seyis hizmeti, günlük bakım ve tımar, ot, yem, talaş, box temizliği ve manej kullanımı dahil (aylık)", "price": "40000", "priceCurrency": "TRY"},
+    {"@type": "Offer", "name": "At pansiyonu 2027, Boş Box: günlük altlık temizliği, yemleme ve temel bakım (aylık)", "price": "30000", "priceCurrency": "TRY"},
+    {"@type": "Offer", "name": "At pansiyonu 2027, Tam Bakım: seyis hizmeti, tımar, lonj, binişe hazırlama, ot, yem, talaş ve box temizliği dahil (aylık)", "price": "40000", "priceCurrency": "TRY"},
+    {"@type": "Offer", "name": "At pansiyonu 2027, Sport Box: Avrupa sport atlarına özel, sınırsız hoca çalışması dahil (aylık)", "price": "55000", "priceCurrency": "TRY"},
     {"@type": "Offer", "name": "Kulüp üyeliği (Bireysel, aylık)", "price": "2500", "priceCurrency": "TRY"},
     {"@type": "Offer", "name": "Arazi turu (1,5 saat)", "price": "4000", "priceCurrency": "TRY"}
   ]
@@ -152,6 +153,16 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
 .feat li{padding-left:1.4rem;position:relative;color:#E4DECB}
 .feat li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border:1px solid #D4B26C;transform:rotate(45deg)}
 @media (max-width:420px){.feat{grid-template-columns:1fr}}
+
+.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1.4rem;margin-top:clamp(2.5rem,6vw,4rem)}
+.pack{display:flex;flex-direction:column;border:1px solid rgba(212,178,108,.35);border-radius:14px;padding:1.8rem 1.5rem;background:rgba(8,23,16,.35)}
+.pack.top{border-color:#D4B26C}
+.pack h3{font-size:1.2rem;color:#F3EBD2}
+.pack .fee{color:#E9D49C;font-size:1.6rem;font-weight:500;margin:.5rem 0 .9rem;font-variant-numeric:tabular-nums}
+.pack .fee small{font-size:.95rem;font-weight:300;color:#C9CDBF}
+.pack p{margin:0 0 1.2rem;color:#C9CDBF}
+.pack .feat{grid-template-columns:1fr;gap:.6rem;margin-bottom:1.4rem}
+.pack .no{font-size:.92rem;margin:auto 0 0;padding-top:1rem;border-top:1px dotted rgba(212,178,108,.35)}
 
 /* prices */
 .prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.4rem}
@@ -262,7 +273,7 @@ footer a{color:#E4DECB}
       <article>
         <svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 18 20 7l15 11M9 15v18h22V15M15 33V22h10v11M15 22l10 11M25 22 15 33"/></svg>
         <h3>At pansiyonu</h3>
-        <p>Geniş boxlar; isterseniz yalnızca box, isterseniz talaş, yem, ot ve seyis bakımı dahil tam bakım.</p>
+        <p>Boş Box, Tam Bakım ve Avrupa sport atlarına özel, hoca çalışmalı Sport Box.</p>
       </article>
       <article>
         <svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M13 6v10a3 3 0 0 1-6 0V6M10 6v28M28 34V6c-4 2-5 8-5 13h5"/></svg>
@@ -297,15 +308,55 @@ footer a{color:#E4DECB}
       <p class="lead">Pansiyondaki her at günlük takip edilir. Bakım, beslenme ve sağlık kontrolleri düzenli olarak yapılır; siz istediğiniz zaman gelip binersiniz.</p>
       <ul class="feat">
         <li>Geniş ve konforlu boxlar</li>
-        <li>Profesyonel seyis hizmeti</li>
-        <li>Günlük bakım ve tımar</li>
-        <li>Ot ve yem ihtiyaçları</li>
-        <li>Talaş ve günlük box temizliği</li>
-        <li>Açık ve kapalı manej kullanımı</li>
-        <li>Veteriner kontrolü</li>
+        <li>Deneyimli seyis ekibi</li>
+        <li>Açık ve kapalı manej</li>
         <li>Doğayla iç içe ortam</li>
       </ul>
       <a class="btn btn-gold" href="https://wa.me/905533368851?text=Merhaba%2C%20at%20pansiyonu%20i%C3%A7in%20bilgi%20ve%20rezervasyon%20istiyorum." target="_blank" rel="noopener">Pansiyon için yazın</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="packs">
+      <article class="pack">
+        <h3>Boş Box</h3>
+        <div class="fee">30.000 ₺ <small>/ ay</small></div>
+        <p>Atıyla kendisi ilgilenmek isteyen at sahipleri için. Günlük temel ihtiyaçlarını seyislerimiz karşılar, gerisi size kalır.</p>
+        <ul class="feat">
+          <li>Atınıza ayrılmış box</li>
+          <li>Seyis tarafından günlük altlık temizliği</li>
+          <li>Günlük yemleme ve temel bakım</li>
+          <li>Kulüp olanaklarının kullanımı</li>
+        </ul>
+        <p class="no">Tımar, lonj çalışması ve atın binişe hazırlanması ile yem, ot ve talaş malzemesi dahil değildir.</p>
+      </article>
+      <article class="pack">
+        <h3>Tam Bakım</h3>
+        <div class="fee">40.000 ₺ <small>/ ay</small></div>
+        <p>Atınızın bütün günlük bakımını biz üstleniyoruz. Kulübe geldiğinizde atınız tımarlanmış, eyerlenmiş ve binişe hazır olur.</p>
+        <ul class="feat">
+          <li>Profesyonel seyis hizmeti</li>
+          <li>Günlük bakım, temizlik ve tımar</li>
+          <li>Düzenli lonj çalışması</li>
+          <li>Atınızın binişe hazırlanması</li>
+          <li>Ot ve yem ihtiyaçları</li>
+          <li>Talaş ve günlük box temizliği</li>
+          <li>Açık ve kapalı manej ile kulüp olanaklarının kullanımı</li>
+        </ul>
+      </article>
+      <article class="pack top">
+        <h3>Sport Box</h3>
+        <div class="fee">55.000 ₺ <small>/ ay</small></div>
+        <p>Avrupa sport atlarına özel. Bakım, beslenme ve antrenman, atınıza göre hazırlanan tek bir programda birleşir.</p>
+        <ul class="feat">
+          <li>Ay boyunca hocayla sınırsız çalışma, 30–35 dakikalık dersler</li>
+          <li>Hoca eşliğinde parkur çalışması</li>
+          <li>Düzenli çalışma programı ve lonj</li>
+          <li>Atınıza özel beslenme ve diyet programı</li>
+          <li>Günlük yem, su ve sağlık takibi</li>
+          <li>Seyis hizmeti, tımar ve bakım</li>
+          <li>Günlük box temizliği</li>
+        </ul>
+      </article>
     </div>
   </div>
 </section>
@@ -370,8 +421,9 @@ footer a{color:#E4DECB}
       <div class="pcard">
         <h3>At pansiyonu · 2027</h3>
         <dl>
-          <div class="row"><dt>Boş standart box <small>(yalnızca box; seyis hizmeti, bakım ve tımar, ot, yem, talaş ve box temizliği dahil değildir)</small></dt><dd>30.000 ₺ <small>/ ay</small></dd></div>
-          <div class="row"><dt>Tam bakım <small>(seyis hizmeti, günlük bakım ve tımar, ot ve yem, talaş ve günlük box temizliği, açık ve kapalı manej kullanımı dahil)</small></dt><dd>40.000 ₺ <small>/ ay</small></dd></div>
+          <div class="row"><dt>Boş Box</dt><dd>30.000 ₺ <small>/ ay</small></dd></div>
+          <div class="row"><dt>Tam Bakım</dt><dd>40.000 ₺ <small>/ ay</small></dd></div>
+          <div class="row"><dt>Sport Box <small>(Avrupa sport atlarına özel)</small></dt><dd>55.000 ₺ <small>/ ay</small></dd></div>
         </dl>
         <h3 style="margin-top:1.8rem">Kulüp üyeliği</h3>
         <dl>
